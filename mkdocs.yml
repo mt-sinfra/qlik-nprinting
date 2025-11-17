@@ -1,1 +1,17 @@
-site_name: My Docs
+site_name: SINFRA Qlik NPrinting 
+nav:
+  - Home: index.md
+  - Guia do Usuário:
+      - Iniciando: user-guide/getting-started.md
+      - Criando relatórios: user-guide/creating-reports.md
+      - Agendamento: user-guide/scheduling-reports.md
+      - News Stand: user-guide/news-stand.md
+  - Guia do Administrador:
+      - Instalação: admin-guide/installation.md
+      - Configuração: admin-guide/configuration.md
+      - Gestão de Usuários: admin-guide/user-management.md
+  - FAQ: faq.md
+  - Relatórios:
+      - Contratos: reports/contratos_venc90d.md
+theme:
+  name: mkdocs

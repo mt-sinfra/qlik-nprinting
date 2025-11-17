@@ -1,17 +1,19 @@
-# Welcome to MkDocs
+# Bem-vindo
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Bem-vindo à Documentação do **Qlik NPrinting da SINFRA** - o serviço de geração de relatórios do Qlik Sense da SINFRA.
 
-## Commands
+## Acesso
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+O painel de gestão da plataforma está disponível no seguinte endereço:
 
-## Project layout
+- Painel administrativo: [https://10.43.193.161:4993](https://10.43.193.161:4993/)
+- Portal NewsStand: [https://10.43.193.161:4994](https://10.43.193.161:4994/)
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+Entre com o e-mail e senha.
+
+## Relatórios
+
+A relação de relatórios atualmente publicados é a seguinte.
+
+* Contratos:
+    - [Contratos Venc 90d](reports/contratos_venc90d.md)
