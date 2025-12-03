@@ -1,61 +1,66 @@
 <html>
-<body style="font-family:Tahoma,Verdana,Sans;">
-    <h1>Contratos com vencimento nos próximos <u>90 dias</u></h1>
-    <p style="text-align: right; font-size: xx-small; color: gray;width: 800px;">Atualizado em %%vDataHoraExecucao%%</p>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #ffffff; margin: 0; padding: 10px;">
+    <div style="width: 800px; margin-bottom: 20px;">
+        <h2 style="color: #333; margin: 0 0 5px 0;">Contratos com vencimento nos próximos <u style="color: #d9534f;">90 dias</u></h2>
+        <p style="text-align: right; font-size: 11px; color: gray; margin: 0;">Atualizado em %%vDataHoraExecucao%%</p>
+    </div>
+
     %%nuPrazoFimVigencia_Level%%
     <div>
     %%cdContrato_Level%%
     <div>
-        <div style="width: 800px; border-top: 1pt solid #999; padding-top: 10px; margin-top: 10px; margin-bottom: 10px;">
-            <div style="display: flex; gap: 2px; align-items: flex-start;">
-                <div style="font-weight: bold; font-size: large;">IC %%cdContrato%%</div>
-                <div style="color: #777; font-size: 14px; padding-top: 4px;margin-left:auto;">%%skOrgaoSetor%%</div>
+        <div style="width: 800px; border: 1px solid #e0e0e0; border-radius: 6px; margin-bottom: 12px; background-color: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.05); overflow: hidden;">
+            <div style="background-color: #f8f9fa; padding: 8px 12px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <div style="font-weight: bold; font-size: 16px; color: #2c3e50;">IC %%cdContrato%%</div>
+                    <div style="color: #777; font-size: 12px; margin-left: 10px;">%%skOrgaoSetor%%</div>
+                </div>
+                <div style="font-size: 12px; font-weight: bold; color: #444;">%%nmCredor%%</div>           
             </div>
-            <div style="display: flex; gap: 2px; align-items: flex-start;">
-                <div style="width: 50%; vertical-align: top;">
-                    <p style="font-size: small;">%%nmCredor%%</p>
-                    <p style="font-size: x-small;text-align: justify;"><em>%%deObjeto%%</em></p>
+
+            <div style="padding: 10px 12px; display: flex; gap: 15px;">
+                <div style="flex: 2; font-size: 11px; color: #555; text-align: justify; line-height: 1.4;">
+                    <strong>Objeto:</strong>%%deObjeto%%
                 </div>
-                <div style="width: 20%; padding: 8px; vertical-align: top; margin-left: auto;text-align: center;">
-                    <p>
-                    <div style="margin: 0 0 5px 0;">
-                        <span style="color: #999999; font-size:x-small;">Valor atual do contrato:</span>
+
+                <div style="flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 11px;">
+                    <div style="border-left: 3px solid #0000ff; padding-left: 6px;">
+                        <div style="color: #999; font-size: 10px;">Valor Atual</div>
+                        <div style="font-weight: bold; color: #333;">%%vlContratoComAditivo%%</div>
                     </div>
-                    <div>
-                        <span
-                            style="color: #0000ff; font-size: 14px;"><strong>%%vlContratoComAditivo%%</strong></span>
+                    <div style="border-left: 3px solid #073B4C; padding-left: 6px;">
+                        <div style="color: #999; font-size: 10px;">Execu&ccedil;&atilde;o</div>
+                        <div style="font-weight: bold; color: #073B4C;">%%vlPercExec%%</div>
                     </div>
-                    </p>
-                    <p>
-                    <div style="margin: 0 0 5px 0;">
-                        <span style="color: #999999; font-size:x-small;">% Execu&ccedil;&atilde;o atual:</span>
+                    <div style="border-left: 3px solid #993300; padding-left: 6px;">
+                        <div style="color: #999; font-size: 10px;">Vencimento</div>
+                        <div style="font-weight: bold; color: #993300;">%%dtFimVigencia%%</div>
                     </div>
-                    <div>
-                        <span
-                            style="color: #%%colorFgExec%%; font-size: 14px;"><strong>%%vlPercExec%%</strong></span>
-                    </div>
-                    </p>
-                </div>
-                <div style="width: 20%; vertical-align: top; padding: 8px; margin-left: auto;text-align: center;">
-                    <p>
-                    <div style="margin: 0 0 5px 0;">
-                        <span style="color: #999999; font-size:x-small;">Data fim da vig&ecirc;ncia:</span>
-                    </div>
-                    <div>
-                        <span style="color: #993300; font-size: 14px;"><strong>%%dtFimVigencia%%</strong></span>
-                    </div>
-                    </p>
-                    <p>
-                    <div style="margin: 10px 0px;">
-                        <span style="color: #999999; font-size:x-small;">Dias restantes:</span>
-                    </div>
-                    <div>
-                        <span
-                            style="background-color: #%%colorBgPrazo%%; color: #%%colorFgPrazo%%; font-size: 18px; padding: 5px 10px; border-radius: 10px;">
-                            <strong>%%nuPrazoFimVigencia%% dias</strong>
+                    <div style="text-align: center;">
+                        <span style="background-color: #FFD166; color: #000; font-weight: bold; font-size: 12px; padding: 4px 8px; border-radius: 12px; display: inline-block; min-width: 60px;">
+                            %%nuPrazoFimVigencia%% dias
                         </span>
                     </div>
-                    </p>
+                </div>
+            </div>
+
+            <div style="background-color: #fafafa; border-top: 1px dotted #ccc; padding: 6px 12px; display: flex; justify-content: space-between; align-items: center; font-size: 11px;">
+                
+                <div style="display: flex; align-items: center; gap: 5px;">
+                    <span style="color: #888;">TRP Emitido:</span>
+                    <span style="font-weight: bold; color: #555;">%%TRP_Emitido_Flag%%</span> 
+                </div>
+
+                <div style="display: flex; align-items: center; gap: 5px;">
+                    <span style="color: #888;">Última Medição:</span>
+                    <span style="font-weight: bold; color: #333;">%%Ultima_Medicao_Tipo%% (%%Periodo_Medicao%%)</span>
+                </div>
+
+                <div style="display: flex; align-items: center; gap: 5px;">
+                    <span style="color: #888;">Status Obra:</span>
+                    <span style="background-color: #e2e6ea; color: #495057; padding: 2px 6px; border-radius: 4px; font-weight: bold;">
+                        Em Andamento (%%Status_Obra_EmAndamento%%) / Concluída (%%Status_Obra_Concluida%%) / Paralisada (%%Status_Obra_Paralisada%%)
+                    </span>
                 </div>
             </div>
         </div>
@@ -63,6 +68,8 @@
     %%/cdContrato_Level%%
     </div>
     %%/nuPrazoFimVigencia_Level%%
-    <div><p style="color: #777;">Relatório gerado via Qlik NPrinting</p>
+    <div>
+        <p style="color: #999; font-size: 10px; margin-top: 20px;">Relatório gerado via Qlik NPrinting - UNIGEP/SINFRA-MT</p>
+    </div>
 </body>
 </html>
